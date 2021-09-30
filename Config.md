@@ -13,5 +13,5 @@ This is the common structure for the _Block Lightness Category_, and _Fluid Ligh
  - `float` **Default Lightness** - this category's default [lightness](https://github.com/StartsMercury/noshades/wiki#-lightness).
  - `Map<String, Float>` **Mappings** - maps registered identifiers to their individual [lightness](https://github.com/StartsMercury/noshades/wiki#-lightness) value; uses _default lightness_ as default.
 
- - **Block Lightness Category** - is for block lightness config.
- - **Fluid Lightness Category** - is for fluid lightness config.
+### Block Lightness Category - is for block lightness config.
+### Fluid Lightness Category - is for fluid lightness config.
