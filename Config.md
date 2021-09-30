@@ -1,10 +1,14 @@
 # Main Category
 
+## Structure
+
  - `boolean` **Enabled** - `true` uses installed features; otherwise use Minecraft's default.
  - `boolean` **Reload Chunks** - `true` reloads rendered chunks to apply changes; otherwise don't rerender and changes are not applied.
  - `float` **Default Lightness** - the base default [lightness](https://github.com/StartsMercury/noshades/wiki#-lightness).
 
 # Lightness Categories
+
+## Structure
 
 This is the common structure for the _Block Lightness Category_, and _Fluid Lightness Category_.
 
